@@ -8190,37 +8190,37 @@
     ]
   },
   {
-    "fetched_at": "2026-11-30T00:03:59Z",
+    "fetched_at": "2026-11-30T09:13:53Z",
     "paths": [
       {
         "path": "/aws-samples/amazon-redshift-udfs",
         "title": "Overview",
-        "count": 39,
-        "uniques": 13
-      },
-      {
-        "path": "/aws-samples/amazon-redshift-udfs/issues",
-        "title": "/issues",
-        "count": 33,
-        "uniques": 9
-      },
-      {
-        "path": "/aws-samples/amazon-redshift-udfs/pulls",
-        "title": "/pulls",
-        "count": 33,
-        "uniques": 7
+        "count": 36,
+        "uniques": 14
       },
       {
         "path": "/aws-samples/amazon-redshift-udfs/blob/master/stored-procedures/sp_populate_mv_definitions/sp_populate_mv_definitions.sql",
         "title": "/blob/master/stored-procedures/sp_populate_mv_definitions/sp_populate_mv_definitions.sql",
-        "count": 32,
-        "uniques": 11
+        "count": 35,
+        "uniques": 12
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/pulls",
+        "title": "/pulls",
+        "count": 31,
+        "uniques": 7
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues",
+        "title": "/issues",
+        "count": 29,
+        "uniques": 9
       },
       {
         "path": "/aws-samples/amazon-redshift-udfs/actions",
         "title": "/actions",
-        "count": 20,
-        "uniques": 4
+        "count": 21,
+        "uniques": 5
       },
       {
         "path": "/aws-samples/amazon-redshift-udfs/activity",
