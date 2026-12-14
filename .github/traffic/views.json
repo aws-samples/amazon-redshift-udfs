@@ -808,5 +808,15 @@
     "timestamp": "2026-12-11T00:00:00Z",
     "count": 43,
     "uniques": 12
+  },
+  {
+    "timestamp": "2026-12-12T00:00:00Z",
+    "count": 38,
+    "uniques": 9
+  },
+  {
+    "timestamp": "2026-12-13T00:00:00Z",
+    "count": 35,
+    "uniques": 6
   }
 ]
