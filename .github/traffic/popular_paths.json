@@ -9293,5 +9293,70 @@
         "uniques": 3
       }
     ]
+  },
+  {
+    "fetched_at": "2026-12-17T09:08:36Z",
+    "paths": [
+      {
+        "path": "/aws-samples/amazon-redshift-udfs",
+        "title": "Overview",
+        "count": 67,
+        "uniques": 16
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/pulls",
+        "title": "/pulls",
+        "count": 58,
+        "uniques": 8
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues",
+        "title": "/issues",
+        "count": 49,
+        "uniques": 6
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/blob/master/stored-procedures/sp_populate_mv_definitions/sp_populate_mv_definitions.sql",
+        "title": "/blob/master/stored-procedures/sp_populate_mv_definitions/sp_populate_mv_definitions.sql",
+        "count": 28,
+        "uniques": 8
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/actions",
+        "title": "/actions",
+        "count": 15,
+        "uniques": 4
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/insights",
+        "title": "/insights",
+        "count": 9,
+        "uniques": 3
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/tree/master/lambda-udfs/f_upper_nodejs(varchar)",
+        "title": "/tree/master/lambda-udfs/f_upper_nodejs(varchar)",
+        "count": 6,
+        "uniques": 3
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues/17",
+        "title": "/issues/17",
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/commit/d8451a299cd8e055236787d0c04eedad544c04ba",
+        "title": "/commit/d8451a299cd8e055236787d0c04eedad544c04ba",
+        "count": 5,
+        "uniques": 3
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/commit/06f4fe58b478a5cc91f7b6372b71f98c38050086",
+        "title": "/commit/06f4fe58b478a5cc91f7b6372b71f98c38050086",
+        "count": 5,
+        "uniques": 2
+      }
+    ]
   }
 ]
