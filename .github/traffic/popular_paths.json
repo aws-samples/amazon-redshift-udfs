@@ -10203,5 +10203,70 @@
         "uniques": 3
       }
     ]
+  },
+  {
+    "fetched_at": "2026-12-31T09:09:06Z",
+    "paths": [
+      {
+        "path": "/aws-samples/amazon-redshift-udfs",
+        "title": "Overview",
+        "count": 96,
+        "uniques": 21
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues",
+        "title": "/issues",
+        "count": 79,
+        "uniques": 12
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/pulls",
+        "title": "/pulls",
+        "count": 77,
+        "uniques": 10
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/actions",
+        "title": "/actions",
+        "count": 17,
+        "uniques": 7
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/tree/master/lambda-udfs/f_kms_decrypt(varchar)",
+        "title": "/tree/master/lambda-udfs/f_kms_decrypt(varchar)",
+        "count": 15,
+        "uniques": 5
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/commit/9fd751da57d5f96eae8b381034fffa79892fffea",
+        "title": "/commit/9fd751da57d5f96eae8b381034fffa79892fffea",
+        "count": 13,
+        "uniques": 4
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues/19",
+        "title": "/issues/19",
+        "count": 12,
+        "uniques": 4
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues/38",
+        "title": "/issues/38",
+        "count": 12,
+        "uniques": 4
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/tree/master/lambda-udfs/f_upper_java(varchar)",
+        "title": "/tree/master/lambda-udfs/f_upper_java(varchar)",
+        "count": 12,
+        "uniques": 4
+      },
+      {
+        "path": "/aws-samples/amazon-redshift-udfs/issues/23",
+        "title": "/issues/23",
+        "count": 12,
+        "uniques": 3
+      }
+    ]
   }
 ]
